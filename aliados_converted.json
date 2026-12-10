@@ -1,0 +1,676 @@
+[
+  {
+    "nombre": "Pix Robotics",
+    "descripcion": "Se especializa en soluciones de automatización inteligente y análisis empresarial. Su enfoque principal es ayudar a las organizaciones a optimizar procesos, mejorar la eficiencia y liberar tiempo para actividades estratégicas. Entre sus servicios destacados se encuentran: 1. PIX RPA: Una plataforma avanzada para la automatización de procesos empresariales, diseñada para reducir tareas rutinarias y aumentar la productividad. 2. PIX BI: Herramientas de inteligencia empresarial que facilitan la toma de decisiones basadas en datos. 3.Gestión de Procesos: Soluciones para digitalizar, analizar y optimizar flujos empresariales.\r\nTambién fomenta una comunidad de aprendizaje y desarrollo, ofreciendo cursos gratuitos, programas de apoyo universitario y eventos para usuarios. Su misión es transformar industrias y promover la innovación continua mediante la integración de tecnología avanzada.",
+    "pais": "Rusia",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "PI",
+    "color": "#212121",
+    "tecnologia": "Automatización Robótica de Procesos (RPA) & IA",
+    "beneficios": "",
+    "web": "https://pixrobotics.com/",
+    "social": "https://www.linkedin.com/company/pix-robotics-latam/posts/?feedView=all"
+  },
+  {
+    "nombre": "CloudFactory",
+    "descripcion": "Empresa global fundada en 2010, especializada en soluciones de inteligencia artificial (IA) y servicios de anotación de datos. Su enfoque combina tecnología avanzada con experiencia humana para ayudar a las organizaciones a desarrollar modelos de IA confiables y escalables. Entre sus servicios destacados se encuentran: 1. Plataforma de Datos de IA: Creación y preparación de conjuntos de datos estructurados de alta calidad para mejorar la precisión y el rendimiento de los modelos de IA. 2. Generative AI Services: Servicios para optimizar modelos de IA generativa mediante la curación de datos, etiquetado preciso y ajuste fino de modelos. 3. Model Oversight: Supervisión y gestión de modelos de IA en producción para garantizar un rendimiento óptimo y resultados confiables\r\nTambién se dedica a capacitar y conectar talento global con oportunidades en línea, promoviendo un impacto social positivo. Su sede principal está en Durham, Carolina del Norte, y cuenta con más de 700 clientes en todo el mundo.",
+    "pais": "Reino Unido",
+    "tipos": [
+      "Formadores",
+      "Empresas"
+    ],
+    "logo": "CL",
+    "color": "#212121",
+    "tecnologia": "Infraestructura de Datos y Etiquetado para Machine Learning",
+    "beneficios": "",
+    "web": "https://www.cloudfactory.com/",
+    "social": "https://www.linkedin.com/company/cloud-factory-a-s/"
+  },
+  {
+    "nombre": "Softserve",
+    "descripcion": "Es una empresa global de tecnología fundada en 1993, especializada en consultoría y desarrollo de software. Su enfoque principal es ayudar a las empresas a acelerar su transformación digital mediante soluciones innovadoras y personalizadas. Entre sus servicios destacados se encuentran: 1. Inteligencia Artificial y Machine Learning: Desarrollo de modelos avanzados para optimizar procesos y mejorar la toma de decisiones. 2. Computación en la Nube: Implementación y gestión de soluciones en la nube para mayor escalabilidad y eficiencia. 3. Big Data y Análisis: Procesamiento y análisis de grandes volúmenes de datos para obtener insights estratégicos. 4. Ciberseguridad: Protección de datos y sistemas frente a amenazas digitales. 5. Diseño de Experiencia de Usuario (UX): Creación de interfaces intuitivas y atractivas para mejorar la interacción con los usuarios.  SoftServe tiene su sede en Austin, Texas, y Lviv, Ucrania, y opera en más de 14 países con más de 12,000 empleados. La empresa colabora con clientes de diversas industrias, como servicios financieros, salud, retail y manufactura, ofreciendo soluciones adaptadas a sus necesidades específicas",
+    "pais": "EE.UU.",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "SO",
+    "color": "#212121",
+    "tecnologia": "Cloud Computing, DevOps & Desarrollo de Software Avanzado",
+    "beneficios": "",
+    "web": "https://www.softserveinc.com/en-us",
+    "social": "https://www.linkedin.com/company/softserve/"
+  },
+  {
+    "nombre": "CI&T",
+    "descripcion": "Especializada en transformación tecnológica, fundada en 1995. Su enfoque principal es ayudar a las organizaciones a navegar y co-crear soluciones innovadoras en cada etapa de su viaje tecnológico. Entre sus servicios destacados se encuentran: 1. Modernización de aplicaciones: Actualización de sistemas para mejorar su rendimiento y adaptabilidad. 2. Servicios en la nube: Implementación y gestión de soluciones escalables y seguras. 3. Datos e inteligencia artificial: Análisis avanzado y desarrollo de modelos de IA para optimizar procesos empresariales. 4. Experiencia del cliente: Diseño de estrategias centradas en el usuario para mejorar la interacción y satisfacción. 5. Innovación digital: Creación de productos digitales y estrategias para impulsar el crecimiento empresarial.\r\nOpera en más de 25 países y cuenta con más de 6,500 empleados. Su plataforma propietaria, CI&T Flow, combina inteligencia artificial y experiencia humana para maximizar la productividad y acelerar los resultados. Además, la empresa está comprometida con la diversidad y la inclusión, promoviendo iniciativas como los principios de empoderamiento de las mujeres de la ONU.",
+    "pais": "Brasil",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "CI",
+    "color": "#212121",
+    "tecnologia": "Arquitectura en la Nube & Transformación Digital Lean",
+    "beneficios": "",
+    "web": "https://ciandt.com/co/",
+    "social": "https://www.linkedin.com/company/ciandt/?originalSubdomain=co"
+  },
+  {
+    "nombre": "Roca Alliances/ Kaseya",
+    "descripcion": "Empresa especializada en la creación de equipos de trabajo transfronterizos y estrategias de generación de demanda basadas en datos. Su enfoque principal es ayudar a las organizaciones a expandirse globalmente mediante la construcción de equipos de alto rendimiento y el desarrollo de estrategias de crecimiento empresarial. Servicios principales: 1. Equipos transfronterizos: Roca Alliances forma equipos con talento diverso en América Latina, facilitando la colaboración y la expansión en múltiples mercados. 2. Generación de demanda: Implementación de estrategias personalizadas para atraer prospectos de alta calidad y optimizar el retorno de inversión en marketing. 3. Soluciones de expansión: Modelos como Build, Operate and Transfer (BOT), reclutamiento y análisis de talento para ayudar a las empresas a escalar sus operaciones en la región. 4. Sindicación de contenido: Creación y distribución de contenido relevante para alcanzar audiencias estratégicas mediante procesos digitales avanzados. 5. Optimización de ventas: Aplicación de metodologías como BANT (Presupuesto, Autoridad, Necesidad y Tiempo) para maximizar la conversión de prospectos en clientes.",
+    "pais": "Nicaragua",
+    "tipos": [
+      "Atracción",
+      "Empresas"
+    ],
+    "logo": "RO",
+    "color": "#212121",
+    "tecnologia": "Ciberseguridad & Gestión Automatizada de Infraestructura TI",
+    "beneficios": "",
+    "web": "https://rocaalliances.com/",
+    "social": "https://www.linkedin.com/company/business-solutions-roca-alliances/?originalSubdomain=co"
+  },
+  {
+    "nombre": "Aimpoint Digital",
+    "descripcion": "Es una firma líder en consultoría de datos e inteligencia artificial, especializada en ayudar a las organizaciones a maximizar el valor de sus datos. Su enfoque combina tecnología avanzada con estrategias personalizadas para resolver problemas complejos y generar resultados medibles. Entre sus servicios destacados se encuentran:\r\n1. Consultoría en análisis de datos: Desarrollo de soluciones analíticas que automatizan procesos y generan insights accionables. 2. Ingeniería de datos: Construcción de infraestructuras modernas para gestionar y optimizar grandes volúmenes de datos. 3. Investigación operativa: Aplicación de modelos matemáticos avanzados para mejorar la toma de decisiones empresariales. 4. Soluciones de inteligencia artificial: Implementación de sistemas de IA tradicionales y generativos para impulsar la innovación y el crecimiento.\r\nAimpoint Digital trabaja con empresas de diversas industrias, ayudándolas a transformar desafíos en oportunidades mediante el uso estratégico de datos y tecnología. ",
+    "pais": "EE.UU.",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "AI",
+    "color": "#212121",
+    "tecnologia": "Analítica Avanzada, Ciencia de Datos & Business Intelligence",
+    "beneficios": "",
+    "web": "https://www.aimpointdigital.com/",
+    "social": "https://www.linkedin.com/company/aimpoint-inc/"
+  },
+  {
+    "nombre": "SproutLoud / Ansira",
+    "descripcion": "SproutLoud, ahora parte de Ansira, es una empresa líder en soluciones de marketing distribuido y local. Su enfoque principal es ayudar a las marcas a conectar con mercados locales a través de herramientas tecnológicas avanzadas y servicios personalizados. Entre sus servicios destacados se encuentran: 1. Plataforma de Marketing Distribuido: Facilita la creación, personalización y ejecución de campañas de marketing localizadas con contenido alineado a la marca. 2. Gestión de Incentivos: Simplifica la administración de programas de incentivos y financiamiento local para maximizar el impacto en los canales de distribución 3. Soluciones de Marketing Local: Ofrece herramientas para atraer y conectar con audiencias locales, optimizando la participación de socios y empleados en la promoción de la marca.\r\nAnsira, al integrar SproutLoud, se posiciona como un líder global en el ecosistema de marketing distribuido, ofreciendo una plataforma robusta y servicios profesionales para sincronizar estrategias a nivel corporativo y local.",
+    "pais": "EE.UU.",
+    "tipos": [
+      "Atracción",
+      "Empresas"
+    ],
+    "logo": "SP",
+    "color": "#212121",
+    "tecnologia": "Automatización de Mercadeo Basada en Datos (SaaS)",
+    "beneficios": "",
+    "web": "https://ansira.com/",
+    "social": "https://www.linkedin.com/company/ansira/"
+  },
+  {
+    "nombre": "Servicios remotos SAS (Anequim)",
+    "descripcion": "Empresa mexicana especializada en la contratación de profesionales remotos para trabajar con clientes en Estados Unidos y Canadá. Su enfoque principal es ofrecer oportunidades laborales a talento bilingüe, permitiendo el crecimiento profesional en diversas áreas como servicio al cliente, contabilidad, administración y marketing. Servicios principales: 1. Empleo remoto: Anequim proporciona estabilidad laboral con contratos a tiempo completo y cumplimiento de regulaciones mexicanas. 2. Diversidad de áreas: Ofrece oportunidades en sectores como mercadotecnia, contaduría, servicio al cliente y administración. 3. Crecimiento profesional: Sus puestos incluyen posibilidades de desarrollo y promoción dentro de la empresa. 4. Balance entre vida y carrera: Promueve un esquema de trabajo flexible con horarios definidos y beneficios adicionales",
+    "pais": "EE.UU.",
+    "tipos": [
+      "Servicios de empleo",
+      "Empresas"
+    ],
+    "logo": "SE",
+    "color": "#212121",
+    "tecnologia": "Automatización de Back-Office & Plataformas CRM",
+    "beneficios": "",
+    "web": "https://anequim.net/",
+    "social": "https://www.linkedin.com/company/anequimus/posts/?feedView=all"
+  },
+  {
+    "nombre": "SAP",
+    "descripcion": "Empresa líder en tecnología y software empresarial, especializada en soluciones para la gestión de negocios. Su enfoque principal es ayudar a las organizaciones a optimizar procesos, mejorar la eficiencia y tomar decisiones estratégicas basadas en datos. Entre sus servicios destacados se encuentran: 1.SAP Cloud Solutions: Plataformas en la nube para la gestión empresarial, incluyendo ERP, CRM y análisis de datos. 2.  SAP Business Technology Platform: Soluciones de inteligencia artificial, machine learning y automatización para impulsar la innovación. 3.SAP S/4HANA: Sistema de planificación de recursos empresariales (ERP) que permite una gestión integrada y en tiempo real. 4. SAP Customer Experience: Herramientas para mejorar la relación con clientes y optimizar estrategias de ventas y marketing. 5. SAP Supply Chain Management: Soluciones para la gestión eficiente de la cadena de suministro y logística.\r\nCuenta con más de 20,000 expertos en servicios y soporte, ofreciendo soluciones personalizadas para empresas de todos los tamaños. Su tecnología es utilizada por organizaciones en diversas industrias, desde manufactura y retail hasta salud y finanzas",
+    "pais": "Alemania",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "SA",
+    "color": "#212121",
+    "tecnologia": "Sistemas ERP Inteligentes, Computación en la Nube & Big Data",
+    "beneficios": "",
+    "web": "https://www.sap.com/latinamerica/index.html?geotargering_redirect=true",
+    "social": "https://www.linkedin.com/company/sap/"
+  },
+  {
+    "nombre": "Pragma",
+    "descripcion": "Es una empresa colombiana con más de 28 años de experiencia en transformación digital, especializada en el desarrollo de soluciones tecnológicas para bancos, retailers y otras industrias. Su enfoque principal es mejorar la vida de las personas mediante la creación de experiencias digitales memorables y la optimización de procesos empresariales.\r\nServicios principales: 1. Ingeniería de software: Desarrollo de aplicaciones móviles y web para alcanzar objetivos de negocio. 2. Ciencia de datos: Análisis avanzado para obtener valor estratégico de los datos. 3. Cloud: Soluciones en la nube para reducir costos, automatizar procesos y mejorar la seguridad. 4. Comercio digital: Creación de e-commerce, marketplaces y apps transaccionales. 5. Diseño y experiencia (UX/UI): Estrategias para incrementar ventas y fidelización mediante activos digitales sostenibles. 6. Consultoría: Innovación y estrategias ejecutables que integran tecnología, mercado y negocio. 7. Outsourcing de talento TI: Equipos especializados para acelerar proyectos de desarrollo.\r\nPragma se destaca por su compromiso con la educación y el crecimiento profesional, promoviendo iniciativas sociales y el desarrollo de talento en América Latina.",
+    "pais": "Colombia",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "PR",
+    "color": "#212121",
+    "tecnologia": "Transformación Digital, Arquitecturas Cloud & Aplicaciones a Medida",
+    "beneficios": "",
+    "web": "https://www.pragma.co/",
+    "social": "https://www.linkedin.com/company/somospragma/posts/?feedView=all"
+  },
+  {
+    "nombre": "Perficient",
+    "descripcion": "Consultora digital global que se especializa en transformar cómo las empresas más grandes del mundo conectan con sus clientes y expanden sus negocios. Con más de 40 ubicaciones globales y miles de estrategas y tecnólogos, Perficient ofrece soluciones integrales para impulsar la innovación y la eficiencia empresarial.\r\nServicios principales: 1. Transformación digital: Ayuda a las empresas a adaptarse y competir en un entorno digital cambiante. 2. Integración en la nube: Soluciones para optimizar procesos y mejorar la escalabilidad. 3. Análisis de datos: Herramientas para tomar decisiones informadas basadas en datos. 4. Innovación y desarrollo de productos: Creación de nuevos productos y líneas de negocio para entrar en mercados emergentes. 5. Experiencia del cliente y marketing digital: Estrategias para adquirir, involucrar y retener clientes a través de múltiples puntos de contacto",
+    "pais": "Colombia",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "PE",
+    "color": "#212121",
+    "tecnologia": "Metodologías Ágiles de Desarrollo, DevOps & Nube",
+    "beneficios": "",
+    "web": "https://www.perficient.com/",
+    "social": "https://www.linkedin.com/company/perficient/"
+  },
+  {
+    "nombre": "Factor IT",
+    "descripcion": "Es una empresa tecnológica especializada en soluciones digitales y transformación empresarial. Su enfoque principal es ayudar a las organizaciones a mantenerse competitivas en un mercado en constante evolución mediante el uso de datos, inteligencia artificial y servicios digitales innovadores.\r\nServicios principales: 1. Transformación y desarrollo digital: Optimización de procesos empresariales para adaptarse a las demandas del mercado. 2. Data & Analytics: Generación de conocimiento accionable a partir de datos para tomar decisiones informadas. 3. Consultoría estratégica: Alineación de objetivos comerciales con las mejores prácticas del mercado. 4. Soporte y continuidad: Garantía de eficiencia operativa mediante soporte técnico especializado.",
+    "pais": "Chile",
+    "tipos": [
+      "Atracción",
+      "Empresas"
+    ],
+    "logo": "FA",
+    "color": "#212121",
+    "tecnologia": "Integración de Sistemas Corporativos & Optimización TI",
+    "beneficios": "",
+    "web": "https://factorit.com/",
+    "social": "https://www.linkedin.com/company/factoritlatam/?originalSubdomain=co"
+  },
+  {
+    "nombre": "Software One",
+    "descripcion": "Es una empresa global líder en soluciones tecnológicas y servicios de gestión de software y nube. Su enfoque principal es ayudar a las organizaciones a optimizar sus operaciones tecnológicas, reducir costos y acelerar su transformación digital. SoftwareOne opera en más de 90 países, cuenta con más de 9,000 empleados y atiende a más de 65,000 clientes en todo el mundo. Su compromiso con la excelencia y las alianzas estratégicas con los principales proveedores tecnológicos lo posicionan como un socio confiable para empresas de todos los tamaños. Entre sus servicios destacados se encuentran:1. Gestión de activos de TI (ITAM): Optimización del uso y consumo de software empresarial para maximizar el valor de las inversiones tecnológicas. 2. Servicios en la nube: Implementación, migración y modernización de aplicaciones en la nube, con soporte continuo para garantizar eficiencia y seguridad. 3. Transformación digital: Soluciones personalizadas para modernizar infraestructuras, aplicaciones y procesos empresariales. 4. Plataforma PyraCloud: Herramienta que proporciona inteligencia procesable basada en datos, visibilidad de costos y control en la adquisición de software.  5. Servicios de inteligencia artificial y análisis de datos: Ayuda a las empresas a aprovechar el poder de los datos y la IA para mejorar la toma de decisiones y la innovación.",
+    "pais": "Colombia",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "SO",
+    "color": "#212121",
+    "tecnologia": "Computación en la Nube (FinOps, Migración Cloud) & Gestión de Activos",
+    "beneficios": "",
+    "web": "https://www.softwareone.com/es-co",
+    "social": "https://www.linkedin.com/company/software-one/"
+  },
+  {
+    "nombre": "Apex IT",
+    "descripcion": "Es una empresa global de consultoría estratégica especializada en soluciones digitales que transforman la experiencia de clientes, empleados, ciudadanos y estudiantes. Su enfoque principal es ayudar a las organizaciones a optimizar procesos y mejorar la eficiencia mediante tecnología avanzada y estrategias personalizadas.\r\nServicios principales: 1. Consultoría estratégica: Planificación táctica y evaluación de despliegues tecnológicos existentes para maximizar el valor organizacional. 2. Implementación de tecnología: Metodologías flexibles para garantizar resultados transparentes y eficientes 3. Servicios gestionados: Soporte continuo para maximizar los beneficios incrementales tras la implementación de tecnología. 4. Gestión de datos maestros (MDM): Estrategias para mejorar la experiencia de clientes y empleados mediante soluciones de datos integradas. 5. Migraciones a la nube: Marco dinámico para trasladar sistemas a tecnologías en la nube. 6. Desarrollo personalizado: Creación de soluciones adaptadas a necesidades específicas utilizando plataformas como PaaS e IaaS (modelos de servicios en la nube que permiten a las empresas desarrollar soluciones personalizadas según sus necesidades tecnológicas.)",
+    "pais": "Brasil",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "AP",
+    "color": "#212121",
+    "tecnologia": "Plataformas de Experiencia de Cliente (CX) & Sistemas CRM",
+    "beneficios": "",
+    "web": "https://apexit.com/",
+    "social": "https://www.linkedin.com/company/apex-it/"
+  },
+  {
+    "nombre": "Kaseya",
+    "descripcion": "Es una empresa líder en soluciones de gestión de TI y ciberseguridad. Su plataforma integrada está diseñada para ayudar a profesionales de TI y proveedores de servicios gestionados (MSP) a optimizar operaciones, mejorar la seguridad y reducir costos. Con más de 500,000 profesionales de TI utilizando sus productos, Kaseya ofrece herramientas para la gestión de endpoints, respaldo y recuperación de datos, seguridad, gestión de riesgos y operaciones de TI.\r\nSu enfoque se centra en proporcionar una solución unificada que elimine la necesidad de múltiples herramientas separadas, permitiendo una administración más eficiente y segura de los sistemas informáticos. Además, Kaseya ha desarrollado programas como Kaseya 365, que combina gestión, seguridad y automatización en una sola plataforma.\r\n\r\n",
+    "pais": "Costa Rica",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "KA",
+    "color": "#212121",
+    "tecnologia": "",
+    "beneficios": "",
+    "web": "https://www.kaseya.com/",
+    "social": "https://www.linkedin.com/company/kaseya/"
+  },
+  {
+    "nombre": "Team International",
+    "descripcion": "Es una empresa global de consultoría y desarrollo de software que se especializa en soluciones de transformación digital. Su enfoque se centra en ayudar a las empresas a optimizar sus procesos tecnológicos mediante servicios de desarrollo de software personalizado, gestión de datos, automatización inteligente y consultoría estratégica.\r\nFundada en 2004 en Estados Unidos, TEAM International ha expandido su presencia a nivel mundial con oficinas en países como Colombia, México, Argentina, Polonia y Portugal. Su equipo de expertos trabaja en diversas áreas, incluyendo inteligencia artificial, seguridad informática y gestión de infraestructura en la nube.\r\n",
+    "pais": "EE.UU.",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "TE",
+    "color": "#212121",
+    "tecnologia": "Aumento de Personal Tecnológico (Staff Augmentation) & Cloud",
+    "beneficios": "",
+    "web": "https://www.teaminternational.com/es",
+    "social": "https://www.linkedin.com/company/team-international/"
+  },
+  {
+    "nombre": "Provectus",
+    "descripcion": "Provectus es una consultora de tecnología de \"primer nivel\" (Artificial Intelligence-first) que se especializa en la transformación digital de empresas mediante el uso de datos. No son simplemente desarrolladores de software; su valor real reside en diseñar infraestructuras de datos complejas y soluciones de Machine Learning (ML).\r\nEspecialización: Son socios consultores de nivel \"Premier\" de Amazon Web Services (AWS), lo que valida su capacidad técnica para implementar soluciones en la nube.\r\nEnfoque: Ayudan a empresas en sectores como salud, banca y retail a pasar de tener \"datos acumulados\" a tener \"predicciones accionables\". Sus servicios abarcan desde el diseño de Data Lakes hasta la modernización de aplicaciones y el despliegue de modelos de IA generativa.\r\nPresencia Global: Aunque nacieron en Silicon Valley, cuentan con centros de ingeniería en Europa y presencia estratégica en diversos mercados internacionales para dar soporte 24/7.",
+    "pais": "EE.UU.",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "PR",
+    "color": "#212121",
+    "tecnologia": "Inteligencia Artificial Avanzada & Soluciones de Datos en la Nube",
+    "beneficios": "",
+    "web": "https://provectus.com/",
+    "social": "https://www.linkedin.com/company/provectus-it-inc/"
+  },
+  {
+    "nombre": "Datalytics - Lovely Tics",
+    "descripcion": "Datalytics es una consultora especializada exclusivamente en el ciclo de vida del dato. Su enfoque no es el desarrollo de software genérico, sino ayudar a las organizaciones a convertirse en Data-Driven (guiadas por datos).\r\n\r\nServicios Core: Se destacan en Data Governance (gobierno de datos), Data Engineering (construcción de tuberías de datos) y Advanced Analytics.\r\n\r\nCultura: Son muy reconocidos por su \"Escuela de Datos\", un programa interno y externo de formación de talento, lo que los posiciona como líderes de pensamiento en el sector.\r\n\r\nPartnerships: Trabajan estrechamente con tecnologías como Snowflake, Microsoft Azure y Databricks.",
+    "pais": "Argentina",
+    "tipos": [
+      "Formadores",
+      "Empresas"
+    ],
+    "logo": "DA",
+    "color": "#212121",
+    "tecnologia": "Ingeniería de Datos, Analítica Predictiva & Gobierno de Datos",
+    "beneficios": "",
+    "web": "datalytics.com",
+    "social": "https://www.linkedin.com/products/megamtechnologies-datalytics/"
+  },
+  {
+    "nombre": "Mi Eslabón",
+    "descripcion": "Mi Eslabón es una empresa tecnológica que ofrece una plataforma integral (SaaS) para la gestión del talento humano y la nómina, pero con un enfoque muy marcado en la operatividad y productividad.\r\n\r\nSolución: Su software permite centralizar desde la contratación y el pago de nómina hasta el control de turnos y la gestión de la seguridad y salud en el trabajo (SG-SST).\r\n\r\nDiferencial: Está diseñada para empresas que manejan una alta densidad de personal (como retail o manufactura), donde el \"eslabón\" entre la empresa y el empleado debe ser digital y eficiente para evitar errores administrativos.\r\n\r\nAlcance: Es una herramienta clave para la transformación digital de los departamentos de RR.HH. en empresas medianas y grandes en Colombia.",
+    "pais": "Colombia",
+    "tipos": [
+      "Servicios de empleo",
+      "Empresas"
+    ],
+    "logo": "MI",
+    "color": "#212121",
+    "tecnologia": "",
+    "beneficios": "",
+    "web": "mieslabon.com",
+    "social": "https://www.instagram.com/mieslabon_/?hl=es-la"
+  },
+  {
+    "nombre": " Innovus Women It",
+    "descripcion": "Descripción Detallada\r\nInnovus Women IT es una empresa con propósito que nació para cerrar la brecha de género en el sector tecnológico. Su modelo de negocio es híbrido, combinando la formación de talento con la prestación de servicios profesionales.\r\n\r\nEnfoque de Género: Su misión principal es empoderar a mujeres en áreas STEM (Ciencia, Tecnología, Ingeniería y Matemáticas), ayudándolas a especializarse en roles técnicos que tradicionalmente han sido dominados por hombres.\r\n\r\nLíneas de Negocio:\r\n\r\nStaffing & Reclutamiento: Conectan a empresas que buscan diversidad en sus equipos con talento femenino altamente calificado en TI.\r\n\r\nFormación (Upskilling): Capacitan a mujeres en habilidades de alta demanda como desarrollo de software, análisis de datos y metodologías ágiles.\r\n\r\nConsultoría: Ofrecen servicios de outsourcing tecnológico y desarrollo de proyectos para empresas que valoran el impacto social y la calidad técnica.\r\n\r\nImpacto: Son una pieza clave en el ecosistema emprendedor colombiano, promoviendo que la tecnología no solo sea una herramienta de progreso económico, sino también de inclusión social.",
+    "pais": "Colombia",
+    "tipos": [
+      "Formadores",
+      "Servicios de empleo",
+      "Atracción",
+      "Empresas"
+    ],
+    "logo": " I",
+    "color": "#212121",
+    "tecnologia": "",
+    "beneficios": "",
+    "web": "https://innovus.io/",
+    "social": "https://www.linkedin.com/company/innovus-business-school/?originalSubdomain=co"
+  },
+  {
+    "nombre": "Triario SAS",
+    "descripcion": "Agencia de Inbound Marketing, automatización y consultoría tecnológica aliada de HubSpot.",
+    "pais": "Colombia",
+    "tipos": [
+      "Atracción",
+      "Empresas"
+    ],
+    "logo": "TR",
+    "color": "#212121",
+    "tecnologia": "HubSpot CRM, Data Analytics, IA aplicada al Marketing",
+    "beneficios": "",
+    "web": "https://www.triario.com",
+    "social": "https://www.linkedin.com/company/triario"
+  },
+  {
+    "nombre": "Mercado Libre",
+    "descripcion": "Plataforma líder de comercio electrónico y servicios tecnofinancieros en América Latina.",
+    "pais": "Argentina",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "ME",
+    "color": "#212121",
+    "tecnologia": "Backend (Java/Go), Inteligencia Artificial, Cloud Architecture, Big Data",
+    "beneficios": "",
+    "web": "https://www.mercadolibre.com.co",
+    "social": "https://www.linkedin.com/company/mercadolibre"
+  },
+  {
+    "nombre": "Tata Consultancy (TCS)",
+    "descripcion": "Multinacional proveedora de servicios de TI, consultoría y soluciones de negocio.",
+    "pais": "India",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "TA",
+    "color": "#212121",
+    "tecnologia": "Cloud (AWS/Azure), DevOps, Full Stack Development, Automatización de Procesos",
+    "beneficios": "",
+    "web": "https://www.tcs.com",
+    "social": "https://www.linkedin.com/company/tata-consultancy-services"
+  },
+  {
+    "nombre": "Bancolombia",
+    "descripcion": "Grupo financiero líder en Colombia con un fuerte ecosistema de transformación digital.",
+    "pais": "Colombia",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "BA",
+    "color": "#212121",
+    "tecnologia": "Arquitectura Cloud, Ciberseguridad, Blockchain, Analítica de Datos avanzada",
+    "beneficios": "",
+    "web": "https://www.bancolombia.com",
+    "social": "https://www.linkedin.com/company/bancolombia"
+  },
+  {
+    "nombre": "Lean Tech/Perfiles y Soluciones",
+    "descripcion": "Empresa proveedora de desarrollo de software y squads de ingeniería para startups en EE.UU.",
+    "pais": "EE.UU.",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "LE",
+    "color": "#212121",
+    "tecnologia": "JavaScript, React, Node.js, Python, DevOps",
+    "beneficios": "",
+    "web": "https://leantech.io",
+    "social": "https://www.linkedin.com/company/leantech-io"
+  },
+  {
+    "nombre": "Ceiba Software",
+    "descripcion": "Compañía de desarrollo de software a la medida con enfoque en metodologías ágiles y calidad de código.",
+    "pais": "Colombia",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "CE",
+    "color": "#212121",
+    "tecnologia": "Metodologías Ágiles (Scrum), Clean Code, .NET, Java, Angular/React",
+    "beneficios": "",
+    "web": "https://www.ceiba.com.co",
+    "social": "https://www.linkedin.com/company/ceiba-software-house"
+  },
+  {
+    "nombre": "QVision",
+    "descripcion": "Empresa especializada en el aseguramiento de calidad de software (QA), testing y automatización.",
+    "pais": "Colombia",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "QV",
+    "color": "#212121",
+    "tecnologia": "Automatización de Pruebas (Selenium, Cypress), DevOps, QA con Inteligencia Artificial",
+    "beneficios": "",
+    "web": "https://www.qvision.tech",
+    "social": "https://www.linkedin.com/company/qvision-technologies"
+  },
+  {
+    "nombre": "Demandfrontier",
+    "descripcion": "Agencia global de servicios tecnológicos de marketing (MarTech) y generación de demanda.",
+    "pais": "EE.UU.",
+    "tipos": [
+      "Atracción"
+    ],
+    "logo": "DE",
+    "color": "#212121",
+    "tecnologia": "Salesforce Marketing Cloud, Marketo, Google Analytics, Integración de datos",
+    "beneficios": "",
+    "web": "https://demandfrontier.com",
+    "social": "https://www.linkedin.com/company/demandfrontier"
+  },
+  {
+    "nombre": "Xtrategy",
+    "descripcion": "Consultora estratégica de negocios enfocada en transformación digital y optimización de procesos.",
+    "pais": "Colombia",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "XT",
+    "color": "#212121",
+    "tecnologia": "Business Intelligence (Power BI), Data Mining, Machine Learning básico",
+    "beneficios": "",
+    "web": "https://xtrategy.co",
+    "social": "https://www.linkedin.com/company/xtrategy"
+  },
+  {
+    "nombre": "Payana",
+    "descripcion": "Plataforma fintech de infraestructura de pagos transfronterizos y gestión de nómina internacional.",
+    "pais": "EE.UU.",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "PA",
+    "color": "#212121",
+    "tecnologia": "APIs financieras, Blockchain, Ciberseguridad transaccional",
+    "beneficios": "",
+    "web": "https://www.payana.com",
+    "social": "https://www.linkedin.com/company/payanahq"
+  },
+  {
+    "nombre": "Aztia",
+    "descripcion": "Empresa de consultoría e ingeniería especializada en soluciones empresariales y analítica.",
+    "pais": "Colombia",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "AZ",
+    "color": "#212121",
+    "tecnologia": "Bases de datos relacionales y NoSQL, Cloud Computing, Arquitectura empresarial",
+    "beneficios": "",
+    "web": "https://aztia.com",
+    "social": "https://www.linkedin.com/company/aztiasas"
+  },
+  {
+    "nombre": "Inveritas",
+    "descripcion": "Firma boutique dedicada al desarrollo ágil y outsourcing de código para proyectos internacionales.",
+    "pais": "Colombia",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "IN",
+    "color": "#212121",
+    "tecnologia": "Mobile Development (Flutter/Kotlin/Swift), Web UI/UX, Node.js",
+    "beneficios": "",
+    "web": "https://inveritas.tech",
+    "social": "https://www.linkedin.com/company/inveritas"
+  },
+  {
+    "nombre": "CCS Global Tech",
+    "descripcion": "Consultora internacional de TI con un fuerte brazo educativo en analítica y Big Data.",
+    "pais": "EE.UU.",
+    "tipos": [
+      "Formadores",
+      "Empresas"
+    ],
+    "logo": "CC",
+    "color": "#212121",
+    "tecnologia": "Microsoft Power BI, SQL Server, Python for Data Science, Azure Cloud",
+    "beneficios": "",
+    "web": "https://ccsglobaltech.com",
+    "social": "https://www.linkedin.com/company/ccs-global-tech"
+  },
+  {
+    "nombre": "Hatchworks",
+    "descripcion": "Empresa estadounidense de desarrollo de software nearshore con centros de ingeniería en Colombia.",
+    "pais": "EE.UU.",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "HA",
+    "color": "#212121",
+    "tecnologia": "Full Stack Dev (React/Node/Python), Cloud Computing (AWS/Azure), UI/UX Design",
+    "beneficios": "",
+    "web": "https://hatchworks.com",
+    "social": "https://www.linkedin.com/company/hatchworks"
+  },
+  {
+    "nombre": "Kruger",
+    "descripcion": "Corporación multinacional de innovación, consultoría y desarrollo tecnológico.",
+    "pais": "Ecuador",
+    "tipos": [
+      "Formadores",
+      "Empresas"
+    ],
+    "logo": "KR",
+    "color": "#212121",
+    "tecnologia": "Blockchain, Inteligencia Artificial, RPA, Transformación Cultural Digital",
+    "beneficios": "",
+    "web": "https://krugercorp.com",
+    "social": "https://www.linkedin.com/company/kruger-corporation"
+  },
+  {
+    "nombre": "SoftwareOne",
+    "descripcion": "Proveedor líder global de soluciones de software de extremo a extremo y tecnología en la nube.",
+    "pais": "Suiza",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "SO",
+    "color": "#212121",
+    "tecnologia": "FinOps, Cloud Governance (Azure/AWS), Modern Workplace, Ciberseguridad",
+    "beneficios": "",
+    "web": "https://www.softwareone.com",
+    "social": "https://www.linkedin.com/company/softwareone"
+  },
+  {
+    "nombre": "N-ix",
+    "descripcion": "Compañía global de ingeniería de software que provee servicios de squads de TI y consultoría técnica.",
+    "pais": "Europa",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "N-",
+    "color": "#212121",
+    "tecnologia": "Big Data, Data Science, VR/AR, Cloud Migration, IoT",
+    "beneficios": "",
+    "web": "https://www.n-ix.com",
+    "social": "https://www.linkedin.com/company/n-ix"
+  },
+  {
+    "nombre": "Incolmotos Yamaha",
+    "descripcion": "Líder en ensamble y comercialización de motocicletas con un fuerte componente de automatización industrial.",
+    "pais": "Colombia",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "IN",
+    "color": "#212121",
+    "tecnologia": "Automatización Industrial, Robótica de ensamble básica, Analítica operativa",
+    "beneficios": "",
+    "web": "https://www.incolmotos-yamaha.com.co",
+    "social": "https://www.linkedin.com/company/incolmotos-yamaha-s-a"
+  },
+  {
+    "nombre": "BAF (Business Alliance for Future)",
+    "descripcion": "Consultora corporativa especializada en agilidad organizacional y modelos de negocio futuros.",
+    "pais": "Colombia",
+    "tipos": [
+      "Empresas"
+    ],
+    "logo": "BA",
+    "color": "#212121",
+    "tecnologia": "MarTech, OKR Tools, Plataformas de colaboración ágil",
+    "beneficios": "",
+    "web": "https://baf.co",
+    "social": "https://www.linkedin.com/company/baf-consulting"
+  },
+  {
+    "nombre": "Biky",
+    "descripcion": "Startup EdTech emergente orientada a soluciones educativas dinámicas y desarrollo infantil.",
+    "pais": "Colombia",
+    "tipos": [
+      "Formadores"
+    ],
+    "logo": "BI",
+    "color": "#212121",
+    "tecnologia": "Mobile UX, E-learning Gamification",
+    "beneficios": "",
+    "web": "https://biky.co",
+    "social": "https://www.linkedin.com/company/biky-app"
+  },
+  {
+    "nombre": "SGF Global ",
+    "descripcion": "Proveedor global de soluciones de talento humano, reclutamiento (staffing), consultoría de RR.HH., BPO y servicios de nómina.",
+    "pais": "EE.UU.",
+    "tipos": [
+      "Servicios de empleo",
+      "Empresas"
+    ],
+    "logo": "SG",
+    "color": "#212121",
+    "tecnologia": "Inteligencia Artificial aplicada al reclutamiento (ATS), automatización de procesos de RR.HH. (HR Tech) y analítica de datos de talento.",
+    "beneficios": "",
+    "web": "sgfglobal.com",
+    "social": "https://www.linkedin.com/company/sgf-global/"
+  },
+  {
+    "nombre": "Incall",
+    "descripcion": "Omnicanalidad integrada mediante soluciones Cloud & Automatización de flujos de contacto.",
+    "pais": "Colombia",
+    "tipos": [
+      "Servicios de empleo"
+    ],
+    "logo": "IN",
+    "color": "#212121",
+    "tecnologia": "Capacitación interna para agentes de contacto y entrenamiento técnico en plataformas CRM/BPO.",
+    "beneficios": "",
+    "web": "incall.com.co",
+    "social": "linkedin.com/company/incall-s-a-s"
+  },
+  {
+    "nombre": "Albert IA",
+    "descripcion": "Inteligencia Artificial (Procesamiento de Lenguaje Natural y analítica predictiva de ventas).",
+    "pais": "Colombia",
+    "tipos": [
+      "Atracción",
+      "Empresas"
+    ],
+    "logo": "AL",
+    "color": "#212121",
+    "tecnologia": "Talleres corporativos sobre la adopción de IA generativa y optimización de flujos comerciales.",
+    "beneficios": "",
+    "web": "albert-ia.com",
+    "social": "linkedin.com/company/albertia-tech"
+  },
+  {
+    "nombre": "UNAC (Corp. Universitaria Adventista)",
+    "descripcion": "Computación en la Nube y arquitecturas de datos integradas en entornos académicos virtuales.",
+    "pais": "Colombia",
+    "tipos": [
+      "Formadores"
+    ],
+    "logo": "UN",
+    "color": "#212121",
+    "tecnologia": "Carreras profesionales, tecnologías, diplomados y educación continua (como Ingeniería de Sistemas).",
+    "beneficios": "",
+    "web": "unac.edu.co",
+    "social": "linkedin.com/school/unac-colombia"
+  },
+  {
+    "nombre": "Tik Tok (nvgroup)",
+    "descripcion": "Algoritmos de recomendación avanzados (Machine Learning) y Big Data aplicados al contenido digital.",
+    "pais": "Colombia",
+    "tipos": [
+      "Atracción"
+    ],
+    "logo": "TI",
+    "color": "#212121",
+    "tecnologia": "Formación especializada en creación de contenido digital, pauta digital (ads) y analítica de audiencias para plataformas.",
+    "beneficios": "",
+    "web": "nvgroup.co",
+    "social": "linkedin.com/company/nvgroup-sas"
+  },
+  {
+    "nombre": "Converzzo",
+    "descripcion": "Automatización de marketing (Marketing Automation) e IA aplicada al análisis del consumidor.",
+    "pais": "Colombia",
+    "tipos": [
+      "Formadores"
+    ],
+    "logo": "CO",
+    "color": "#212121",
+    "tecnologia": "Programas formativos en marketing digital, optimización de e-commerce y uso de herramientas digitales para negocios.",
+    "beneficios": "",
+    "web": "converzzo.com",
+    "social": "linkedin.com/company/converzzo"
+  },
+  {
+    "nombre": "Oracle ONE",
+    "descripcion": "Programa educativo y de empleabilidad gratuito y virtual de Oracle, diseñado para capacitar a personas en tecnología y conectarlas con el mercado laboral.",
+    "pais": "Brasil",
+    "tipos": [
+      "Formadores",
+      "Empresas"
+    ],
+    "logo": "OR",
+    "color": "#212121",
+    "tecnologia": "Computación en la nube (Oracle Cloud Infrastructure - OCI), Inteligencia Artificial (IA) generativa, bases de datos autónomas y Ciencia de Datos.",
+    "beneficios": "",
+    "web": "https://www.oracle.com/br/one",
+    "social": "https://www.linkedin.com/company/oracle/"
+  }
+]
